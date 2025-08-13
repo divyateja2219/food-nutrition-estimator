@@ -1,0 +1,6 @@
+streamlit
+google-cloud-vision
+python-dotenv
+requests
+pillow
+pandas
